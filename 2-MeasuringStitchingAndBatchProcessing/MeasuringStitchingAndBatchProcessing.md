@@ -220,8 +220,8 @@ Unzip `BBBC008_partial.zip` from the Data folder which contains a subset of data
 Try applying the skills you have learnt above and from the Counting and Measuring worksheet to batch process the BBBC008:
 - Set the scale of the image to 0.1 microns per pixel
 - Draw a 10 μm green scale bar in the bottom left corner
-- Print out the filename and spot count to the log ()
-
+- Save the filename and spot count a results table
+  
 Use the Fiji toolbar search and the macro recorder `Plugins > Macros > Record` to find out how to write the different commands needed. Test each part of the macro separately before trying to combine them. Use batch processing to apply the macro to all the images. You can use the Script Editor to write the macro if you prefer and then either save it and open in the Batch Process window or copy and paste it into the window. 
 
 ### 🤔 Investigate
