@@ -13,7 +13,7 @@ Please don't skip the Investigate sections and just rush through the Step-by-Ste
 ## 📁 Preparation
 
 ### **Download the associated Data folder**
-**➡️ [Download the Data folder (ZIP)](https://github.com/Laura190/ImageAnalysisWorksheets/raw/main/ColocalisationAndRegistration/Data.zip)**
+**➡️ [Download the Data folder (ZIP)](https://github.com/Laura190/ImageAnalysisWorksheets/raw/main/5-ColocalisationAndRegistration/Data.zip)**
 
 Download the data before continuing:
 1. Click the link above to grab the ZIP archive.
